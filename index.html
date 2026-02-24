@@ -10,16 +10,19 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      background: #ffffff;
-      font-family: Arial, sans-serif;
+      background: #000;
+      overflow: hidden;
     }
-    img {
-      max-width: 90%;
-      height: auto;
+
+    video {
+      max-width: 100%;
+      max-height: 100%;
     }
   </style>
 </head>
 <body>
-  <img src="coming-soon.png" alt="SokoCart coming soon" />
+  <video autoplay muted loop playsinline>
+    <source src="coming-soon.mp4" type="video/mp4">
+  </video>
 </body>
 </html>
